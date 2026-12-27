@@ -13,7 +13,7 @@
     "@angular/compiler": "^16.0.0",
     "@angular/core": "^16.0.0",
     "@angular/platform-browser": "^16.0.0",
-    "rxjs": "^7.8.0",
+    "rxjs": "^7.8.2",
     "tslib": "2.9.1",
     "zone.js": "^0.13.3"
   },

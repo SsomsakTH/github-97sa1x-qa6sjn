@@ -9,9 +9,9 @@
     "typecheck": "tsc -p src/tsconfig.app.json --noEmit"
   },
   "dependencies": {
-    "@angular/common": "^16.0.0",
-    "@angular/compiler": "^16.0.0",
-    "@angular/core": "^16.0.0",
+    "@angular/common": "^20.3.34",
+    "@angular/compiler": "^20.3.28",
+    "@angular/core": "^20.3.28",
     "@angular/platform-browser": "^16.0.0",
     "rxjs": "^7.8.2",
     "tslib": "2.9.1",
